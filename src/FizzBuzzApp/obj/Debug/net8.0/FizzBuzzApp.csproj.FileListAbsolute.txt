@@ -1,0 +1,14 @@
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\bin\Debug\net8.0\FizzBuzzApp.exe
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\bin\Debug\net8.0\FizzBuzzApp.deps.json
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\bin\Debug\net8.0\FizzBuzzApp.runtimeconfig.json
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\bin\Debug\net8.0\FizzBuzzApp.dll
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\bin\Debug\net8.0\FizzBuzzApp.pdb
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.AssemblyInfoInputs.cache
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.AssemblyInfo.cs
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.csproj.CoreCompileInputs.cache
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.dll
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\refint\FizzBuzzApp.dll
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.pdb
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\FizzBuzzApp.genruntimeconfig.cache
+C:\Users\agent\Desktop\fizzbuzz 2.0\src\FizzBuzzApp\obj\Debug\net8.0\ref\FizzBuzzApp.dll
